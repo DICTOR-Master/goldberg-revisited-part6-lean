@@ -4,7 +4,7 @@ public import GoldbergRevisited.Basic
 
 @[expose] public section
 
-/-! `FilledBy` as in the statement file of #134 v3 (goldberg-revisited-part2-lean), needed by the copied `HexaFill`. -/
+/-! `FilledBy` as in DICTO's Part II statement file (version 3), needed by the copied `HexaFill`. -/
 
 namespace GoldbergRevisited
 
