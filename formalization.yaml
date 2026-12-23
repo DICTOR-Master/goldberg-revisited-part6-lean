@@ -36,8 +36,8 @@ sources:
     location: "draft, not yet published"
     relationship: "formalizes"
     note: >-
-      Theorem 1 for the rebuilt symbols, Proposition 2 and the counts of
-      Section 5, as stated in the theorems below. Not formalised: 10-I, 10-VII, 10-IX (Koch's Dirichlet regions; no construction in the sources held); 10-III to 10-VI and 10-VIII (no ten-faced convex union of two copies of the named heptahedra found on the members searched); 10-X and 10-XI (the parent 13-I not reconstructed); 10-XXIV (the 18-hedron not defined in the sources held); 10-XXIII (the tiling of its parent, the cluster of four 7-XXVII, is computed exactly but not proved in Lean); the faces, edges and face-vertex formulas of the pieces given as cuts of a parent (exact Python checks; no lemma here for the corners of a convex hull cut by a plane); whether Goldberg's list is complete (open); the identification of each rebuilt solid with Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).
+      Theorem 1 for the rebuilt symbols (filling space; faces, edges and
+      formula of one member each), Proposition 2 and the counts of Section 5, as stated in the theorems below. Not formalised: 10-I, 10-VII, 10-IX (Koch's Dirichlet regions; no construction in the sources held); 10-III to 10-VI and 10-VIII (no ten-faced convex union of two copies of the named heptahedra found on the members searched); 10-X and 10-XI (the parent 13-I not reconstructed); 10-XXIV (the 18-hedron not defined in the sources held); 10-XXIII (the tiling of its parent, the cluster of four 7-XXVII, is computed exactly but not proved in Lean); the faces, edges and formulas of members other than the one counted for each symbol; whether Goldberg's list is complete (open); the identification of each rebuilt solid with Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).
     license: "CC-BY-SA-4.0"
     author_endorsement: "participated"
   - title: "On the space-filling decahedra"
@@ -70,8 +70,8 @@ related_formalizations:
 
 status:
   scope: >-
-    Formalised (goldberg10II_fillsSpace, goldberg10II_faces, goldberg10XXV_fillsSpace, goldberg10XIII_fillsSpace, goldberg10XX_fillsSpace, goldberg10XXI_fillsSpace, goldberg10XXII_fillsSpace, goldberg10XVIII_fillsSpace, goldberg10XIX_fillsSpace, goldberg10XV_fillsSpace, goldberg10XVI_fillsSpace, goldberg12VI0_fillsSpace, goldberg10XII_fillsSpace, goldberg10XIV_fillsSpace, goldberg10X_printed, goldberg10X_control, goldberg10XXIV_printed, goldberg10XXIV_control, goldbergLH_printed, goldbergLH_control, goldberg10_rows_pass; namespace GoldbergRevisited.Decahedra).
-    Not formalised: 10-I, 10-VII, 10-IX (Koch's Dirichlet regions; no construction in the sources held); 10-III to 10-VI and 10-VIII (no ten-faced convex union of two copies of the named heptahedra found on the members searched); 10-X and 10-XI (the parent 13-I not reconstructed); 10-XXIV (the 18-hedron not defined in the sources held); 10-XXIII (the tiling of its parent, the cluster of four 7-XXVII, is computed exactly but not proved in Lean); the faces, edges and face-vertex formulas of the pieces given as cuts of a parent (exact Python checks; no lemma here for the corners of a convex hull cut by a plane); whether Goldberg's list is complete (open); the identification of each rebuilt solid with Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).
+    Formalised (goldberg10II_fillsSpace, goldberg10II_faces, goldberg10XXV_faces, goldberg10XIII_faces, goldberg10XX_faces, goldberg10XXI_faces, goldberg10XXII_faces, goldberg10XXVI_faces, goldberg10XVIII_faces, goldberg10XIX_faces, goldberg10XV_faces, goldberg10XVI_faces, goldberg10XVII_faces, goldberg10XII_faces, goldberg10XIV_faces, goldberg12VI0_faces, goldberg10XXV_fillsSpace, goldberg10XIII_fillsSpace, goldberg10XX_fillsSpace, goldberg10XXI_fillsSpace, goldberg10XXII_fillsSpace, goldberg10XVIII_fillsSpace, goldberg10XIX_fillsSpace, goldberg10XV_fillsSpace, goldberg10XVI_fillsSpace, goldberg12VI0_fillsSpace, goldberg10XII_fillsSpace, goldberg10XIV_fillsSpace, goldberg10X_printed, goldberg10X_control, goldberg10XXIV_printed, goldberg10XXIV_control, goldbergLH_printed, goldbergLH_control, goldberg10_rows_pass; namespace GoldbergRevisited.Decahedra).
+    Not formalised: 10-I, 10-VII, 10-IX (Koch's Dirichlet regions; no construction in the sources held); 10-III to 10-VI and 10-VIII (no ten-faced convex union of two copies of the named heptahedra found on the members searched); 10-X and 10-XI (the parent 13-I not reconstructed); 10-XXIV (the 18-hedron not defined in the sources held); 10-XXIII (the tiling of its parent, the cluster of four 7-XXVII, is computed exactly but not proved in Lean); the faces, edges and formulas of members other than the one counted for each symbol; whether Goldberg's list is complete (open); the identification of each rebuilt solid with Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -233,6 +233,76 @@ alignment:
       module: "Challenge"
       status: "proved"
       note: "Section 5: the other twenty-four printed rows pass the counts."
+    - source: "Part VI Theorem 1, 10-XXV"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XXV_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XXV: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 12 corners, 10 faces, 20 edges, Euler, and Goldberg's face-vertex formula 100054-20(10)."
+    - source: "Part VI Theorem 1, 10-XIII"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XIII_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XIII: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 10 corners, 10 faces, 18 edges, Euler, and Goldberg's face-vertex formula 1036-64."
+    - source: "Part VI Theorem 1, 10-XX"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XX_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XX: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 15 corners, 10 faces, 23 edges, Euler, and Goldberg's face-vertex formula 2260-1(14)."
+    - source: "Part VI Theorem 1, 10-XXI"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XXI_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XXI: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 14 corners, 10 faces, 22 edges, Euler, and Goldberg's face-vertex formula 3052-2(12)."
+    - source: "Part VI Theorem 1, 10-XXII"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XXII_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XXII: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 16 corners, 10 faces, 24 edges, Euler, and Goldberg's face-vertex formula 3250-(16)."
+    - source: "Part VI Theorem 1, 10-XXVI"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XXVI_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XXVI: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 16 corners, 10 faces, 24 edges, Euler, and Goldberg's face-vertex formula 104014-(16)."
+    - source: "Part VI Theorem 1, 10-XVIII"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XVIII_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XVIII: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 16 corners, 10 faces, 24 edges, Euler, and Goldberg's face-vertex formula 1630-(16)."
+    - source: "Part VI Theorem 1, 10-XIX"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XIX_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XIX: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 16 corners, 10 faces, 24 edges, Euler, and Goldberg's face-vertex formula 1630-(16)."
+    - source: "Part VI Theorem 1, 10-XV"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XV_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XV: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 12 corners, 10 faces, 20 edges, Euler, and Goldberg's face-vertex formula 1072-48."
+    - source: "Part VI Theorem 1, 10-XVI"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XVI_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XVI: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 13 corners, 10 faces, 21 edges, Euler, and Goldberg's face-vertex formula 1090-3(10)."
+    - source: "Part VI Theorem 1, 10-XVII"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XVII_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XVII: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 12 corners, 10 faces, 20 edges, Euler, and Goldberg's face-vertex formula 1153-48."
+    - source: "Part VI Theorem 1, 10-XII"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XII_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XII: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 10 corners, 10 faces, 18 edges, Euler, and Goldberg's face-vertex formula 1036-64."
+    - source: "Part VI Theorem 1, 10-XIV"
+      lean: "GoldbergRevisited.Decahedra.goldberg10XIV_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-XIV: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 11 corners, 10 faces, 19 edges, Euler, and Goldberg's face-vertex formula 1054-56."
+    - source: "Part VI Theorem 1, 12-VI-0"
+      lean: "GoldbergRevisited.Decahedra.goldberg12VI0_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "12-VI-0: the member counted in Section 4, as the hull of its corners (each parent and piece with its own corner and face-plane certificate, checked by decide); 11 corners, 12 faces, 21 edges, Euler, and Goldberg's face-vertex formula 66-92."
 
 acknowledgements: >-
   Mathlib and the Lean FRO toolchain; the Palomar template. Mathematical

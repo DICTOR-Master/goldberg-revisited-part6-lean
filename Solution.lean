@@ -4,6 +4,7 @@ public import Mathlib
 public import GoldbergRevisited.Statement
 public import GoldbergRevisited.P6Halves
 public import GoldbergRevisited.P6FaceData
+public import GoldbergRevisited.P6Cuts
 
 @[expose] public section
 
@@ -130,6 +131,62 @@ theorem goldberg10_rows_pass :
     RowCounts [(8, 1), (7, 0), (6, 0), (5, 0), (4, 5), (3, 4)] [(5, 2), (4, 0), (3, 10)] 10 20 ∧
     RowCounts [(8, 1), (7, 0), (6, 4), (5, 0), (4, 1), (3, 4)] [(3, 16)] 10 24 := by
   exact _root_.GoldbergRevisited.p6_rows_pass
+
+theorem goldberg10XXV_faces :
+    FaceData fd10XXV 12 10 20 [(8, 1), (7, 0), (6, 0), (5, 0), (4, 5), (3, 4)] [(5, 2), (4, 0), (3, 10)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XXV_faces
+
+theorem goldberg10XIII_faces :
+    FaceData fd10XIII 10 10 18 [(6, 1), (5, 0), (4, 3), (3, 6)] [(4, 6), (3, 4)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XIII_faces
+
+theorem goldberg10XX_faces :
+    FaceData fd10XX 15 10 23 [(6, 2), (5, 2), (4, 6), (3, 0)] [(4, 1), (3, 14)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XX_faces
+
+theorem goldberg10XXI_faces :
+    FaceData fd10XXI 14 10 22 [(6, 3), (5, 0), (4, 5), (3, 2)] [(4, 2), (3, 12)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XXI_faces
+
+theorem goldberg10XXII_faces :
+    FaceData fd10XXII 16 10 24 [(6, 3), (5, 2), (4, 5), (3, 0)] [(3, 16)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XXII_faces
+
+theorem goldberg10XXVI_faces :
+    FaceData fd10XXVI 16 10 24 [(8, 1), (7, 0), (6, 4), (5, 0), (4, 1), (3, 4)] [(3, 16)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XXVI_faces
+
+theorem goldberg10XVIII_faces :
+    FaceData fd10XVIII 16 10 24 [(6, 1), (5, 6), (4, 3), (3, 0)] [(3, 16)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XVIII_faces
+
+theorem goldberg10XIX_faces :
+    FaceData fd10XIX 16 10 24 [(6, 1), (5, 6), (4, 3), (3, 0)] [(3, 16)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XIX_faces
+
+theorem goldberg10XV_faces :
+    FaceData fd10XV 12 10 20 [(6, 1), (5, 0), (4, 7), (3, 2)] [(4, 4), (3, 8)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XV_faces
+
+theorem goldberg10XVI_faces :
+    FaceData fd10XVI 13 10 21 [(6, 1), (5, 0), (4, 9), (3, 0)] [(4, 3), (3, 10)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XVI_faces
+
+theorem goldberg10XVII_faces :
+    FaceData fd10XVII 12 10 20 [(6, 1), (5, 1), (4, 5), (3, 3)] [(4, 4), (3, 8)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XVII_faces
+
+theorem goldberg10XII_faces :
+    FaceData fd10XII 10 10 18 [(6, 1), (5, 0), (4, 3), (3, 6)] [(4, 6), (3, 4)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XII_faces
+
+theorem goldberg10XIV_faces :
+    FaceData fd10XIV 11 10 19 [(6, 1), (5, 0), (4, 5), (3, 4)] [(4, 5), (3, 6)] := by
+  exact _root_.GoldbergRevisited.p6_fd10XIV_faces
+
+theorem goldberg12VI0_faces :
+    FaceData reducedBee 11 12 21 [(4, 6), (3, 6)] [(4, 9), (3, 2)] := by
+  exact _root_.GoldbergRevisited.p6_reducedBee_faces
 
 end Decahedra
 

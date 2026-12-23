@@ -354,6 +354,45 @@ def p6XVIIIcone : Set Space :=
 def p6XIXcone (t : ℝ) : Set Space :=
   {z | 0 ≤ inner ℝ (!₂[-1 - nr 2 * t, nr 2 + t, t - 1] : Space) z} ∩ {z | inner ℝ (!₂[t - 1, -1 - nr 2 * t, nr 2 + t] : Space) z ≤ 0}
 
+/-- the member of nr 10-XXV whose faces are counted (Section nr 4) -/
+def fd10XXV : Set Space := tenOfDiamonds ∩ {z | inner ℝ (!₂[0, 0, 1] : Space) z ≤ 1 / nr 2}
+
+/-- the member of nr 10-XIII whose faces are counted (Section nr 4) -/
+def fd10XIII : Set Space := pencil ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}
+
+/-- the member of nr 10-XX whose faces are counted (Section nr 4) -/
+def fd10XX : Set Space := trap12V ∩ {z | inner ℝ (!₂[nr 8, 0, 1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XXI whose faces are counted (Section nr 4) -/
+def fd10XXI : Set Space := cell12 1 (nr 2 : ℝ) (1 / nr 2) (1 / nr 2) 1 ∩ {z | inner ℝ (!₂[nr 3, 1, 0] : Space) z ≤ 0}
+
+/-- the member of nr 10-XXII whose faces are counted (Section nr 4) -/
+def fd10XXII : Set Space := truncOct ∩ {z | inner ℝ (!₂[nr 2, nr 2, -1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XXVI whose faces are counted (Section nr 4) -/
+def fd10XXVI : Set Space := truncOct ∩ {z | inner ℝ (!₂[0, 0, 1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XVIII whose faces are counted (Section nr 4) -/
+def fd10XVIII : Set Space := truncOct ∩ p6XVIIIcone
+
+/-- the member of nr 10-XIX whose faces are counted (Section nr 4) -/
+def fd10XIX : Set Space := truncOct ∩ p6XIXcone (1 / nr 3)
+
+/-- the member of nr 10-XV whose faces are counted (Section nr 4) -/
+def fd10XV : Set Space := doubleBee ∩ {z | inner ℝ (!₂[nr 2, 1, nr 3] : Space) z ≤ 0}
+
+/-- the member of nr 10-XVI whose faces are counted (Section nr 4) -/
+def fd10XVI : Set Space := doubleBee ∩ {z | inner ℝ (!₂[1, 1, 1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XVII whose faces are counted (Section nr 4) -/
+def fd10XVII : Set Space := doubleBee ∩ {z | inner ℝ (!₂[1, 0, nr 2] : Space) z ≤ 0}
+
+/-- the member of nr 10-XII whose faces are counted (Section nr 4) -/
+def fd10XII : Set Space := reducedBee ∩ {z | inner ℝ (!₂[1, 1, 1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XIV whose faces are counted (Section nr 4) -/
+def fd10XIV : Set Space := reducedBee ∩ {z | inner ℝ (!₂[1, 0, nr 2] : Space) z ≤ 0}
+
 def sidesSum (l : List (ℕ × ℕ)) : ℕ := (l.map fun p => p.1 * p.2).sum
 
 def countSum (l : List (ℕ × ℕ)) : ℕ := (l.map Prod.snd).sum
@@ -514,6 +553,76 @@ theorem goldberg10_rows_pass :
     RowCounts [(7, 1), (6, 0), (5, 1), (4, 4), (3, 4)] [(4, 4), (3, 8)] 10 20 ∧
     RowCounts [(8, 1), (7, 0), (6, 0), (5, 0), (4, 5), (3, 4)] [(5, 2), (4, 0), (3, 10)] 10 20 ∧
     RowCounts [(8, 1), (7, 0), (6, 4), (5, 0), (4, 1), (3, 4)] [(3, 16)] 10 24 := by
+  sorry
+
+/-- **10-XXV: corners, faces, edges and formula 100054-20(10) of the member counted** -/
+theorem goldberg10XXV_faces :
+    FaceData fd10XXV 12 10 20 [(8, 1), (7, 0), (6, 0), (5, 0), (4, 5), (3, 4)] [(5, 2), (4, 0), (3, 10)] := by
+  sorry
+
+/-- **10-XIII: corners, faces, edges and formula 1036-64 of the member counted** -/
+theorem goldberg10XIII_faces :
+    FaceData fd10XIII 10 10 18 [(6, 1), (5, 0), (4, 3), (3, 6)] [(4, 6), (3, 4)] := by
+  sorry
+
+/-- **10-XX: corners, faces, edges and formula 2260-1(14) of the member counted** -/
+theorem goldberg10XX_faces :
+    FaceData fd10XX 15 10 23 [(6, 2), (5, 2), (4, 6), (3, 0)] [(4, 1), (3, 14)] := by
+  sorry
+
+/-- **10-XXI: corners, faces, edges and formula 3052-2(12) of the member counted** -/
+theorem goldberg10XXI_faces :
+    FaceData fd10XXI 14 10 22 [(6, 3), (5, 0), (4, 5), (3, 2)] [(4, 2), (3, 12)] := by
+  sorry
+
+/-- **10-XXII: corners, faces, edges and formula 3250-(16) of the member counted** -/
+theorem goldberg10XXII_faces :
+    FaceData fd10XXII 16 10 24 [(6, 3), (5, 2), (4, 5), (3, 0)] [(3, 16)] := by
+  sorry
+
+/-- **10-XXVI: corners, faces, edges and formula 104014-(16) of the member counted** -/
+theorem goldberg10XXVI_faces :
+    FaceData fd10XXVI 16 10 24 [(8, 1), (7, 0), (6, 4), (5, 0), (4, 1), (3, 4)] [(3, 16)] := by
+  sorry
+
+/-- **10-XVIII: corners, faces, edges and formula 1630-(16) of the member counted** -/
+theorem goldberg10XVIII_faces :
+    FaceData fd10XVIII 16 10 24 [(6, 1), (5, 6), (4, 3), (3, 0)] [(3, 16)] := by
+  sorry
+
+/-- **10-XIX: corners, faces, edges and formula 1630-(16) of the member counted** -/
+theorem goldberg10XIX_faces :
+    FaceData fd10XIX 16 10 24 [(6, 1), (5, 6), (4, 3), (3, 0)] [(3, 16)] := by
+  sorry
+
+/-- **10-XV: corners, faces, edges and formula 1072-48 of the member counted** -/
+theorem goldberg10XV_faces :
+    FaceData fd10XV 12 10 20 [(6, 1), (5, 0), (4, 7), (3, 2)] [(4, 4), (3, 8)] := by
+  sorry
+
+/-- **10-XVI: corners, faces, edges and formula 1090-3(10) of the member counted** -/
+theorem goldberg10XVI_faces :
+    FaceData fd10XVI 13 10 21 [(6, 1), (5, 0), (4, 9), (3, 0)] [(4, 3), (3, 10)] := by
+  sorry
+
+/-- **10-XVII: corners, faces, edges and formula 1153-48 of the member counted** -/
+theorem goldberg10XVII_faces :
+    FaceData fd10XVII 12 10 20 [(6, 1), (5, 1), (4, 5), (3, 3)] [(4, 4), (3, 8)] := by
+  sorry
+
+/-- **10-XII: corners, faces, edges and formula 1036-64 of the member counted** -/
+theorem goldberg10XII_faces :
+    FaceData fd10XII 10 10 18 [(6, 1), (5, 0), (4, 3), (3, 6)] [(4, 6), (3, 4)] := by
+  sorry
+
+/-- **10-XIV: corners, faces, edges and formula 1054-56 of the member counted** -/
+theorem goldberg10XIV_faces :
+    FaceData fd10XIV 11 10 19 [(6, 1), (5, 0), (4, 5), (3, 4)] [(4, 5), (3, 6)] := by
+  sorry
+
+/-- **12-VI-0: corners, faces, edges and formula 66-92 of the member counted** -/
+theorem goldberg12VI0_faces :
+    FaceData reducedBee 11 12 21 [(4, 6), (3, 6)] [(4, 9), (3, 2)] := by
   sorry
 
 end Decahedra

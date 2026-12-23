@@ -512,6 +512,45 @@ def p6XVIIIcone : Set Space :=
 def p6XIXcone (t : ℝ) : Set Space :=
   {z | 0 ≤ inner ℝ (!₂[-1 - nr 2 * t, nr 2 + t, t - 1] : Space) z} ∩ {z | inner ℝ (!₂[t - 1, -1 - nr 2 * t, nr 2 + t] : Space) z ≤ 0}
 
+/-- the member of nr 10-XXV whose faces are counted (Section nr 4) -/
+def fd10XXV : Set Space := tenOfDiamonds ∩ {z | inner ℝ (!₂[0, 0, 1] : Space) z ≤ 1 / nr 2}
+
+/-- the member of nr 10-XIII whose faces are counted (Section nr 4) -/
+def fd10XIII : Set Space := pencil ∩ {z | inner ℝ (!₂[1, 0, 0] : Space) z ≤ 0}
+
+/-- the member of nr 10-XX whose faces are counted (Section nr 4) -/
+def fd10XX : Set Space := trap12V ∩ {z | inner ℝ (!₂[nr 8, 0, 1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XXI whose faces are counted (Section nr 4) -/
+def fd10XXI : Set Space := cell12 1 (nr 2 : ℝ) (1 / nr 2) (1 / nr 2) 1 ∩ {z | inner ℝ (!₂[nr 3, 1, 0] : Space) z ≤ 0}
+
+/-- the member of nr 10-XXII whose faces are counted (Section nr 4) -/
+def fd10XXII : Set Space := truncOct ∩ {z | inner ℝ (!₂[nr 2, nr 2, -1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XXVI whose faces are counted (Section nr 4) -/
+def fd10XXVI : Set Space := truncOct ∩ {z | inner ℝ (!₂[0, 0, 1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XVIII whose faces are counted (Section nr 4) -/
+def fd10XVIII : Set Space := truncOct ∩ p6XVIIIcone
+
+/-- the member of nr 10-XIX whose faces are counted (Section nr 4) -/
+def fd10XIX : Set Space := truncOct ∩ p6XIXcone (1 / nr 3)
+
+/-- the member of nr 10-XV whose faces are counted (Section nr 4) -/
+def fd10XV : Set Space := doubleBee ∩ {z | inner ℝ (!₂[nr 2, 1, nr 3] : Space) z ≤ 0}
+
+/-- the member of nr 10-XVI whose faces are counted (Section nr 4) -/
+def fd10XVI : Set Space := doubleBee ∩ {z | inner ℝ (!₂[1, 1, 1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XVII whose faces are counted (Section nr 4) -/
+def fd10XVII : Set Space := doubleBee ∩ {z | inner ℝ (!₂[1, 0, nr 2] : Space) z ≤ 0}
+
+/-- the member of nr 10-XII whose faces are counted (Section nr 4) -/
+def fd10XII : Set Space := reducedBee ∩ {z | inner ℝ (!₂[1, 1, 1] : Space) z ≤ 0}
+
+/-- the member of nr 10-XIV whose faces are counted (Section nr 4) -/
+def fd10XIV : Set Space := reducedBee ∩ {z | inner ℝ (!₂[1, 0, nr 2] : Space) z ≤ 0}
+
 def sidesSum (l : List (ℕ × ℕ)) : ℕ := (l.map fun p => p.1 * p.2).sum
 
 def countSum (l : List (ℕ × ℕ)) : ℕ := (l.map Prod.snd).sum

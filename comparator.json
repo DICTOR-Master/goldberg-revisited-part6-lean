@@ -22,7 +22,21 @@
     "GoldbergRevisited.Decahedra.goldberg10XXIV_control",
     "GoldbergRevisited.Decahedra.goldbergLH_printed",
     "GoldbergRevisited.Decahedra.goldbergLH_control",
-    "GoldbergRevisited.Decahedra.goldberg10_rows_pass"
+    "GoldbergRevisited.Decahedra.goldberg10_rows_pass",
+    "GoldbergRevisited.Decahedra.goldberg10XXV_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XIII_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XX_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XXI_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XXII_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XXVI_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XVIII_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XIX_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XV_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XVI_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XVII_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XII_faces",
+    "GoldbergRevisited.Decahedra.goldberg10XIV_faces",
+    "GoldbergRevisited.Decahedra.goldberg12VI0_faces"
   ],
   "permitted_axioms": [
     "propext",
