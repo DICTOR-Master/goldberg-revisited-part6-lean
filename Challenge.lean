@@ -361,6 +361,24 @@ def countSum (l : List (ℕ × ℕ)) : ℕ := (l.map Prod.snd).sum
 def RowCounts (fs vs : List (ℕ × ℕ)) (F E : ℕ) : Prop :=
   countSum fs = F ∧ sidesSum fs = 2 * E ∧ sidesSum vs = 2 * E ∧ countSum vs + F = E + 2
 
+/-- **face data** (as Part IV): `P` is the convex hull of `nv` distinct corners; `nf` face planes with every corner on the side `≤`, the
+incidences, `ne` edges (pairs of planes sharing two corners), Euler, and Goldberg's face-vertex formula read from `fs` and `vs` -/
+def FaceData (P : Set Space) (nv nf ne : ℕ) (fs vs : List (ℕ × ℕ)) : Prop :=
+  ∃ (V : Fin nv → Space) (N : Fin nf → Space × ℝ) (I : Fin nv → Fin nf → Bool),
+    P = convexHull ℝ (Set.range V) ∧ Function.Injective V ∧
+    (∀ i j, inner ℝ (N j).1 (V i) ≤ (N j).2) ∧
+    (∀ i j, inner ℝ (N j).1 (V i) = (N j).2 ↔ I i j = true) ∧
+    (∀ j, (N j).1 ≠ 0) ∧
+    (∀ j, ∃ a b c, I a j = true ∧ I b j = true ∧ I c j = true ∧ LinearIndependent ℝ ![V b - V a, V c - V a]) ∧
+    (∀ i, 3 ≤ (Finset.univ.filter fun j => I i j = true).card) ∧
+    (∀ j k, j ≠ k → ∃ i, I i j ≠ I i k) ∧
+    (Finset.univ.filter fun p : Fin nf × Fin nf =>
+      p.1 < p.2 ∧ 2 ≤ (Finset.univ.filter fun i => I i p.1 = true ∧ I i p.2 = true).card).card = ne ∧
+    nv + nf = ne + 2 ∧
+    (∀ q ∈ fs, (Finset.univ.filter fun j => (Finset.univ.filter fun i => I i j = true).card = q.1).card = q.2) ∧
+    (∀ q ∈ vs, (Finset.univ.filter fun i => (Finset.univ.filter fun j => I i j = true).card = q.1).card = q.2) ∧
+    (fs.map Prod.snd).sum = nf ∧ (vs.map Prod.snd).sum = nv
+
 end Decahedra
 
 -- END DEFINITIONS
@@ -372,6 +390,11 @@ open Set
 /-- **10-II, the ten-of-diamonds** -/
 theorem goldberg10II_fillsSpace :
     FillsSpace tenOfDiamonds := by
+  sorry
+
+/-- **10-II: corners, faces, edges and formula 28-404 of the ten-of-diamonds** -/
+theorem goldberg10II_faces :
+    FaceData tenOfDiamonds 8 10 16 [(4, 2), (3, 8)] [(5, 4), (4, 0), (3, 4)] := by
   sorry
 
 /-- **10-XXV, the octagon-ten** -/

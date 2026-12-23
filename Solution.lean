@@ -3,6 +3,7 @@ module
 public import Mathlib
 public import GoldbergRevisited.Statement
 public import GoldbergRevisited.P6Halves
+public import GoldbergRevisited.P6FaceData
 
 @[expose] public section
 
@@ -23,6 +24,10 @@ namespace Decahedra
 theorem goldberg10II_fillsSpace :
     FillsSpace tenOfDiamonds := by
   exact _root_.GoldbergRevisited.tod_fillsSpace
+
+theorem goldberg10II_faces :
+    FaceData tenOfDiamonds 8 10 16 [(4, 2), (3, 8)] [(5, 4), (4, 0), (3, 4)] := by
+  exact _root_.GoldbergRevisited.p6_10II_faces
 
 theorem goldberg10XXV_fillsSpace :
     FillsSpace todLow := by

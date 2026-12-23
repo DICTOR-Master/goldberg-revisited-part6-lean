@@ -3,6 +3,7 @@
   "solution_module": "Solution",
   "theorem_names": [
     "GoldbergRevisited.Decahedra.goldberg10II_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10II_faces",
     "GoldbergRevisited.Decahedra.goldberg10XXV_fillsSpace",
     "GoldbergRevisited.Decahedra.goldberg10XIII_fillsSpace",
     "GoldbergRevisited.Decahedra.goldberg10XX_fillsSpace",
