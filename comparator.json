@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GoldbergRevisited.Decahedra.goldberg10II_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XXV_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XIII_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XX_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XXI_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XXII_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XVIII_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XIX_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XV_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XVI_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg12VI0_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XII_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10XIV_fillsSpace",
+    "GoldbergRevisited.Decahedra.goldberg10X_printed",
+    "GoldbergRevisited.Decahedra.goldberg10X_control",
+    "GoldbergRevisited.Decahedra.goldberg10XXIV_printed",
+    "GoldbergRevisited.Decahedra.goldberg10XXIV_control",
+    "GoldbergRevisited.Decahedra.goldbergLH_printed",
+    "GoldbergRevisited.Decahedra.goldbergLH_control",
+    "GoldbergRevisited.Decahedra.goldberg10_rows_pass"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
