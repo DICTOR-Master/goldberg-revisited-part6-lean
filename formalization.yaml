@@ -37,7 +37,7 @@ sources:
     relationship: "formalizes"
     note: >-
       Theorem 1 for the rebuilt symbols, Proposition 2 and the counts of
-      Section 5, as stated in the theorems below. Not formalised: 10-I, 10-VII, 10-IX (Koch's Dirichlet regions; no construction in the sources held); 10-III to 10-VI and 10-VIII (no ten-faced convex union of two copies of the named heptahedra found on the members searched); 10-X and 10-XI (the parent 13-I not reconstructed); 10-XXIV (the 18-hedron not defined in the sources held); 10-XXIII (the tiling of its parent, the cluster of four 7-XXVII, is computed exactly but not proved in Lean); the faces, edges and face-vertex formulas of the rebuilt pieces (exact Python checks, not Lean); whether Goldberg's list is complete (open); the identification of each rebuilt solid with Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).
+      Section 5, as stated in the theorems below. Not formalised: 10-I, 10-VII, 10-IX (Koch's Dirichlet regions; no construction in the sources held); 10-III to 10-VI and 10-VIII (no ten-faced convex union of two copies of the named heptahedra found on the members searched); 10-X and 10-XI (the parent 13-I not reconstructed); 10-XXIV (the 18-hedron not defined in the sources held); 10-XXIII (the tiling of its parent, the cluster of four 7-XXVII, is computed exactly but not proved in Lean); the faces, edges and face-vertex formulas of the pieces given as cuts of a parent (exact Python checks; no lemma here for the corners of a convex hull cut by a plane); whether Goldberg's list is complete (open); the identification of each rebuilt solid with Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).
     license: "CC-BY-SA-4.0"
     author_endorsement: "participated"
   - title: "On the space-filling decahedra"
@@ -70,8 +70,8 @@ related_formalizations:
 
 status:
   scope: >-
-    Formalised (goldberg10II_fillsSpace, goldberg10XXV_fillsSpace, goldberg10XIII_fillsSpace, goldberg10XX_fillsSpace, goldberg10XXI_fillsSpace, goldberg10XXII_fillsSpace, goldberg10XVIII_fillsSpace, goldberg10XIX_fillsSpace, goldberg10XV_fillsSpace, goldberg10XVI_fillsSpace, goldberg12VI0_fillsSpace, goldberg10XII_fillsSpace, goldberg10XIV_fillsSpace, goldberg10X_printed, goldberg10X_control, goldberg10XXIV_printed, goldberg10XXIV_control, goldbergLH_printed, goldbergLH_control, goldberg10_rows_pass; namespace GoldbergRevisited.Decahedra).
-    Not formalised: 10-I, 10-VII, 10-IX (Koch's Dirichlet regions; no construction in the sources held); 10-III to 10-VI and 10-VIII (no ten-faced convex union of two copies of the named heptahedra found on the members searched); 10-X and 10-XI (the parent 13-I not reconstructed); 10-XXIV (the 18-hedron not defined in the sources held); 10-XXIII (the tiling of its parent, the cluster of four 7-XXVII, is computed exactly but not proved in Lean); the faces, edges and face-vertex formulas of the rebuilt pieces (exact Python checks, not Lean); whether Goldberg's list is complete (open); the identification of each rebuilt solid with Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).
+    Formalised (goldberg10II_fillsSpace, goldberg10II_faces, goldberg10XXV_fillsSpace, goldberg10XIII_fillsSpace, goldberg10XX_fillsSpace, goldberg10XXI_fillsSpace, goldberg10XXII_fillsSpace, goldberg10XVIII_fillsSpace, goldberg10XIX_fillsSpace, goldberg10XV_fillsSpace, goldberg10XVI_fillsSpace, goldberg12VI0_fillsSpace, goldberg10XII_fillsSpace, goldberg10XIV_fillsSpace, goldberg10X_printed, goldberg10X_control, goldberg10XXIV_printed, goldberg10XXIV_control, goldbergLH_printed, goldbergLH_control, goldberg10_rows_pass; namespace GoldbergRevisited.Decahedra).
+    Not formalised: 10-I, 10-VII, 10-IX (Koch's Dirichlet regions; no construction in the sources held); 10-III to 10-VI and 10-VIII (no ten-faced convex union of two copies of the named heptahedra found on the members searched); 10-X and 10-XI (the parent 13-I not reconstructed); 10-XXIV (the 18-hedron not defined in the sources held); 10-XXIII (the tiling of its parent, the cluster of four 7-XXVII, is computed exactly but not proved in Lean); the faces, edges and face-vertex formulas of the pieces given as cuts of a parent (exact Python checks; no lemma here for the corners of a convex hull cut by a plane); whether Goldberg's list is complete (open); the identification of each rebuilt solid with Goldberg's drawing (Table 1 and Section 4 of the paper give the reading).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []
@@ -133,6 +133,11 @@ alignment:
       module: "Challenge"
       status: "proved"
       note: "10-II: the ten-of-diamonds (one member, as rebuilt in Section 4.1)."
+    - source: "Part VI Theorem 1, 10-II"
+      lean: "GoldbergRevisited.Decahedra.goldberg10II_faces"
+      module: "Challenge"
+      status: "proved"
+      note: "10-II: corners, the ten face planes and every incidence of the ten-of-diamonds; 10 faces, 16 edges, Euler, and Goldberg's face-vertex formula 28-404."
     - source: "Part VI Theorem 1, 10-XXV"
       lean: "GoldbergRevisited.Decahedra.goldberg10XXV_fillsSpace"
       module: "Challenge"
